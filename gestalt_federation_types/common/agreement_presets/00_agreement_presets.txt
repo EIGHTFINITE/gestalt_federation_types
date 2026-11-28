@@ -171,10 +171,6 @@ preset_subsidiary = {
 			NOT = { has_country_flag = heir_of_the_khan_khan }
 		}
 		NOT = { has_origin = origin_nomadic_purger }
-		tech_unlocked_ratio = {
-			who = from
-			ratio >= @protectorate_tech_threshold
-		}
 	}
 }
 
@@ -605,6 +601,7 @@ preset_protectorate = {
 	potential = {
 		from = {
 			NOR = {
+				is_megacorp = yes
 				has_origin = origin_imperial_vassal_overlord
 				has_country_flag = heir_of_the_khan_khan
 			}
